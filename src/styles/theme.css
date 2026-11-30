@@ -1,0 +1,15 @@
+/* Design tokens — palette بدرجات مشبعة ومريحة (مستوحاة من بيطار لكن أكثر حيوية) */
+@theme {
+  --color-primary:#0e9f94;
+  --color-secondary:#0a8a86;
+  --color-accent:#f59e2b;
+  --color-background:#ffffff;
+  --color-surface:#effaf8;
+  --color-surface-alt:#d6f1ec;
+  --color-text:#16322f;
+  --color-text-muted:#587270;
+  --color-border:#c9e6e1;
+  --color-button:#0e9f94;
+  --color-button-hover:#0a8479;
+  --font-sans:'IBM Plex Sans Arabic','Tajawal',system-ui,sans-serif;
+}
